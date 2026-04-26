@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1",
+    "title": "O Senhor dos Anéis",
+    "author": "J.R.R. Tolkien",
+    "category": "ficção",
+    "price": 89.90,
+    "available_copies": 3,
+    "description": "A épica jornada de Frodo e seus companheiros para destruir o Um Anel e salvar a Terra-Média.",
+    "avg_rating": 0.0,
+    "rating_count": 0
+  },
+  {
+    "id": "2",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "técnico",
+    "price": 79.90,
+    "available_copies": 2,
+    "description": "Guia essencial para escrever código limpo, legível e de fácil manutenção.",
+    "avg_rating": 0.0,
+    "rating_count": 0
+  },
+  {
+    "id": "3",
+    "title": "O Pequeno Príncipe",
+    "author": "Antoine de Saint-Exupéry",
+    "category": "infantil",
+    "price": 34.90,
+    "available_copies": 5,
+    "description": "Uma história encantadora sobre amizade, amor e os mistérios da vida vista pelos olhos de uma criança.",
+    "avg_rating": 0.0,
+    "rating_count": 0
+  },
+  {
+    "id": "4",
+    "title": "1984",
+    "author": "George Orwell",
+    "category": "ficção",
+    "price": 44.90,
+    "available_copies": 4,
+    "description": "Uma distopia sombria onde o Grande Irmão controla todos os aspectos da vida humana.",
+    "avg_rating": 0.0,
+    "rating_count": 0
+  },
+  {
+    "id": "5",
+    "title": "Design Patterns",
+    "author": "Gang of Four",
+    "category": "técnico",
+    "price": 99.90,
+    "available_copies": 1,
+    "description": "Os 23 padrões de projeto clássicos para desenvolvimento orientado a objetos.",
+    "avg_rating": 0.0,
+    "rating_count": 0
+  },
+  {
+    "id": "6",
+    "title": "A Menina que Roubava Livros",
+    "author": "Markus Zusak",
+    "category": "ficção",
+    "price": 54.90,
+    "available_copies": 2,
+    "description": "Ambientada na Alemanha nazista, narrada pela Morte, a história de Liesel Meminger e seu amor pelos livros.",
+    "avg_rating": 0.0,
+    "rating_count": 0
+  },
+  {
+    "id": "7",
+    "title": "Python Fluente",
+    "author": "Luciano Ramalho",
+    "category": "técnico",
+    "price": 129.90,
+    "available_copies": 3,
+    "description": "O guia definitivo para escrever Python idiomático e eficiente.",
+    "avg_rating": 0.0,
+    "rating_count": 0
+  },
+  {
+    "id": "8",
+    "title": "Diário de um Banana",
+    "author": "Jeff Kinney",
+    "category": "infantil",
+    "price": 29.90,
+    "available_copies": 6,
+    "description": "As aventuras hilariantes de Greg Heffley no ensino médio, contadas em quadrinhos e texto.",
+    "avg_rating": 0.0,
+    "rating_count": 0
+  },
+  {
+    "id": "9",
+    "title": "Admirável Mundo Novo",
+    "author": "Aldous Huxley",
+    "category": "ficção",
+    "price": 49.90,
+    "available_copies": 0,
+    "description": "Uma sociedade futura onde felicidade e estabilidade são garantidas pelo controle total da biologia humana.",
+    "avg_rating": 0.0,
+    "rating_count": 0
+  },
+  {
+    "id": "10",
+    "title": "O Mundo de Sofia",
+    "author": "Jostein Gaarder",
+    "category": "infantil",
+    "price": 59.90,
+    "available_copies": 2,
+    "description": "Uma introdução à história da filosofia ocidental através de uma aventura misteriosa.",
+    "avg_rating": 0.0,
+    "rating_count": 0
+  }
+]
